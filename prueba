@@ -1,0 +1,38 @@
+print("IMPLEMENTACION DE CONJUNTOS")
+
+# Conjunto de estudiantes
+estudiantes = {"Ana", "Carlos", "Luis", "Ana"}
+
+print("Conjunto inicial:")
+print(estudiantes)
+
+# Agregar estudiante
+estudiantes.add("Maria")
+
+# Eliminar estudiante
+estudiantes.remove("Carlos")
+
+print("Conjunto actualizado:")
+print(estudiantes)
+
+
+print("\nIMPLEMENTACION DE MAPAS")
+
+# Diccionario de notas
+notas = {
+    "Ana": 9,
+    "Carlos": 8,
+    "Luis": 10
+}
+
+print("Notas iniciales:")
+print(notas)
+
+# Agregar estudiante
+notas["Maria"] = 9
+
+# Modificar nota
+notas["Carlos"] = 10
+
+print("Notas actualizadas:")
+print(notas)
